@@ -1,0 +1,21 @@
+# Game files, installers, build outputs, and caches (NEVER commit copyrighted game assets)
+src_win/
+dist/
+build_cache/
+prebuilt/
+*.exe
+*.bin
+*.xnb
+*.ogv
+*.ogg
+*.dat
+*.pdb
+*.dll
+
+# .NET build artifacts
+**/bin/
+**/obj/
+*.tmp
+*.log
+log.txt
+log_game.txt
